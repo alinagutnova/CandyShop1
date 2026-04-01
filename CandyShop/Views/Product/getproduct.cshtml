@@ -1,0 +1,12 @@
+﻿@model Product
+@{
+    ViewData["Title"] = "Товар";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Товар с ID @Model.Id</h1>
+    <p>Название: @Model.Name</p>
+    <p>Описание: @Model.Description</p>
+    <p>Цена: @Model.Cost р.</p>
+</div>
+

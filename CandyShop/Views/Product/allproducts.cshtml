@@ -1,0 +1,15 @@
+﻿@model List<Product>
+@{
+    ViewData["Title"] = "Товары";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Товары на @DateTime.Now.ToShortDateString()</h1>
+    @foreach (var item in Model)
+    {
+    <p>Название: @item.Name</p>
+    <p>Описание: @item.Description</p>
+    <p>Цена: @item.Cost р.</p>
+    }
+</div>
+
